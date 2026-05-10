@@ -16,7 +16,16 @@ The core digital banking platform requires a mechanism to asynchronously monitor
   - `AlertMapper` for converting alert logs to alert responses.
   - Service contracts/interfaces for event processing, idempotency, alert access, and rule evaluation.
   - Lightweight validation and mapper tests.
-- **Note:** Runtime business flow is not implemented yet.
+- Added Sprint 1B-1 core business logic:
+  - Alert rule implementations for high-value transactions, withdrawals, and outbound transfers.
+  - Rule evaluation, idempotency, event processing, and alert service implementations.
+  - Alert not found and already acknowledged domain exceptions.
+  - Lightweight service and rule unit tests.
+- Added Sprint 1B-2 REST API layer:
+  - Manual transaction event ingestion endpoint.
+  - Alert query, alert detail, account alert query, and acknowledge endpoints.
+  - Global exception handling with stable error responses.
+  - Lightweight controller tests.
 
 ## Planned Roadmap
 - **Sprint 1**: REST event ingestion and base rule engine.
@@ -50,10 +59,8 @@ docker compose up -d
 ```
 
 ## Limitations
-- REST event ingestion endpoint is not implemented yet.
-- Alert rule implementations are not implemented yet.
-- Event processing business flow is not implemented yet.
-- Alert query APIs are not implemented yet.
 - Kafka integration is documented but NOT YET active.
-- Idempotency logic implementation is not implemented yet.
 - Testcontainers integration tests are not implemented yet.
+- Authentication/JWT is not implemented yet.
+- Frontend is not implemented yet.
+- Advanced concurrent duplicate handling is not implemented yet.
