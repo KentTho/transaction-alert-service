@@ -9,11 +9,11 @@ The `TransactionEvent` represents an occurrence of a transaction in the core sys
 - `transactionId`: Long
 - `accountId`: Long
 - `relatedAccountId`: Long (nullable)
-- `transactionType`: String (DEPOSIT, WITHDRAWAL, TRANSFER)
+- `transactionType`: String (DEPOSIT, WITHDRAWAL, TRANSFER_OUT, TRANSFER_IN)
 - `amount`: BigDecimal
 - `currency`: String
-- `occurredAt`: Instant (ISO-8601)
-- `description`: String
+- `occurredAt`: LocalDateTime (ISO-8601 local date-time, for example `2026-05-10T16:30:00`)
+- `description`: String (nullable)
 
 ## Example JSON
 ```json
@@ -23,10 +23,10 @@ The `TransactionEvent` represents an occurrence of a transaction in the core sys
   "transactionId": 105,
   "accountId": 12345,
   "relatedAccountId": 67890,
-  "transactionType": "TRANSFER",
+  "transactionType": "TRANSFER_OUT",
   "amount": 15000.00,
   "currency": "USD",
-  "occurredAt": "2026-05-09T10:00:00Z",
+  "occurredAt": "2026-05-10T16:30:00",
   "description": "Transfer to another account"
 }
 ```

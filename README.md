@@ -3,12 +3,20 @@
 ## Problem Solved
 The core digital banking platform requires a mechanism to asynchronously monitor transactions and detect suspicious behavior (like high-value transfers) without slowing down the core transaction processing flow.
 
-## Current Sprint 0 Scope
+## Current Implemented Scope
 - Scaffolded Spring Boot 4.0.6 project structure.
 - Defined Agile and Architecture documentation.
 - Configured base properties and Flyway schema for `alert_logs` and `processed_events`.
 - Prepared Docker Compose environment for PostgreSQL.
-- **Note:** No business logic, Kafka consumers, or REST endpoints are implemented yet.
+- Added Sprint 1A domain model foundations:
+  - JPA entities for `alert_logs` and `processed_events`.
+  - Enums for transaction, alert, severity, alert status, and processing status values.
+  - `TransactionEvent` DTO and response DTO contracts.
+  - Repository interfaces for alert logs and processed events.
+  - `AlertMapper` for converting alert logs to alert responses.
+  - Service contracts/interfaces for event processing, idempotency, alert access, and rule evaluation.
+  - Lightweight validation and mapper tests.
+- **Note:** Runtime business flow is not implemented yet.
 
 ## Planned Roadmap
 - **Sprint 1**: REST event ingestion and base rule engine.
@@ -42,5 +50,10 @@ docker compose up -d
 ```
 
 ## Limitations
+- REST event ingestion endpoint is not implemented yet.
+- Alert rule implementations are not implemented yet.
+- Event processing business flow is not implemented yet.
+- Alert query APIs are not implemented yet.
 - Kafka integration is documented but NOT YET active.
-- There are no active alert rules evaluated.
+- Idempotency logic implementation is not implemented yet.
+- Testcontainers integration tests are not implemented yet.
