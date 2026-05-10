@@ -4,7 +4,7 @@
 The core digital banking platform requires a mechanism to asynchronously monitor transactions and detect suspicious behavior (like high-value transfers) without slowing down the core transaction processing flow.
 
 ## Current Sprint 0 Scope
-- Scaffolded Spring Boot 3.x project structure.
+- Scaffolded Spring Boot 4.0.6 project structure.
 - Defined Agile and Architecture documentation.
 - Configured base properties and Flyway schema for `alert_logs` and `processed_events`.
 - Prepared Docker Compose environment for PostgreSQL.

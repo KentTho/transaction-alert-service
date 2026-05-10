@@ -1,8 +1,6 @@
 spring:
   application:
     name: transaction-alert-service
-  profiles:
-    active: dev # Can be overridden by environment variable
   config:
     import: optional:file:.env[.properties]
 
