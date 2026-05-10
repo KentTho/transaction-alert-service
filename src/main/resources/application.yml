@@ -1,0 +1,22 @@
+spring:
+  application:
+    name: transaction-alert-service
+  profiles:
+    active: dev # Can be overridden by environment variable
+  config:
+    import: optional:file:.env[.properties]
+
+management:
+  endpoints:
+    web:
+      exposure:
+        include: health,info,prometheus
+  endpoint:
+    health:
+      show-details: always
+
+springdoc:
+  api-docs:
+    path: /v3/api-docs
+  swagger-ui:
+    path: /swagger-ui.html
