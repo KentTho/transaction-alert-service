@@ -58,9 +58,15 @@ docker compose up -d
 ./mvnw spring-boot:run -Dspring-boot.run.profiles=dev
 ```
 
+## Runtime Verification and Learning Docs
+- [Manual API Test Guide](docs/testing/MANUAL_API_TEST_GUIDE.md)
+- [Postman Requests](docs/testing/POSTMAN_REQUESTS.md)
+- [Project 2 Learning Notes](docs/learning/PROJECT_2_LEARNING_NOTES.md)
+
 ## Limitations
 - Kafka integration is documented but NOT YET active.
 - Testcontainers integration tests are not implemented yet.
 - Authentication/JWT is not implemented yet.
 - Frontend is not implemented yet.
 - Advanced concurrent duplicate handling is not implemented yet.
+- CI/CD is not implemented yet.
